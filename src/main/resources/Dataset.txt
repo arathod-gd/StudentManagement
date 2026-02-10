@@ -1,0 +1,4 @@
+Name: Alice | Marks: [75.0] | Aggregate: 75.00 | Grade: B
+Name: Bob | Marks: [65.0] | Aggregate: 65.00 | Grade: C
+Name: Suroop | Marks: [80.0, 90.0] | Aggregate: 85.00 | Grade: B
+Name: Adi | Marks: [80.0, 90.0] | Aggregate: 85.00 | Grade: B
